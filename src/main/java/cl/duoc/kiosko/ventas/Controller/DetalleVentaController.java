@@ -45,8 +45,7 @@ public class DetalleVentaController {
     @GetMapping("")
     public ResponseEntity<List<DetalleVenta>> listarDetallesVentas(){
         List<DetalleVenta> detallesEncontrados= detalleVentaService.listDetalleVenta();
-        //Otra forma
-        //List<DetalleVenta> detallesEncontrados= detalleVentaService.listDetalleVenta();
+        //Otra forma//List<DetalleVenta> detallesEncontrados= detalleVentaService.listDetalleVenta();
         // return ResponseEntity.ok(detallesEncontrados);
         if(detallesEncontrados.isEmpty()){
             return ResponseEntity.noContent().build();
